@@ -5,7 +5,7 @@
     "baseValue": 100,
     "priceField": "Close",
     "currencyNote": "국내 종목은 KRW, 미국 지수는 index level. 차트는 모두 시작점 100으로 정규화.",
-    "generatedAt": "2026-11-28T08:23:46+09:00",
+    "generatedAt": "2026-11-29T07:06:56+09:00",
     "timezone": "Asia/Seoul",
     "source": "Yahoo Finance via yfinance"
   },
@@ -363,13 +363,13 @@
       "market": "INDEX",
       "startDate": "2020-01-02",
       "startPrice": 2175.1699,
-      "latestDate": "2026-11-26",
-      "latestPrice": 4711.21,
+      "latestDate": "2026-11-27",
+      "latestPrice": 4915.6802,
       "initialShares": null,
       "initialInvested": 2175.1699,
-      "currentValue": 4711.21,
-      "profit": 2536.04,
-      "returnPct": 116.5904
+      "currentValue": 4915.6802,
+      "profit": 2740.5103,
+      "returnPct": 125.9906
     },
     {
       "id": "SP500",
@@ -118871,6 +118871,11 @@
         "2026-11-26",
         216.5904,
         4711.21
+      ],
+      [
+        "2026-11-27",
+        225.9906,
+        4915.6802
       ]
     ],
     "SP500": [
