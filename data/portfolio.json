@@ -5,7 +5,7 @@
     "baseValue": 100,
     "priceField": "Close",
     "currencyNote": "국내 종목은 KRW, 미국 지수는 index level. 차트는 모두 시작점 100으로 정규화.",
-    "generatedAt": "2026-11-30T07:07:46+09:00",
+    "generatedAt": "2026-12-01T14:43:47+09:00",
     "timezone": "Asia/Seoul",
     "source": "Yahoo Finance via yfinance"
   },
@@ -139,13 +139,13 @@
       "market": "CUSTOM",
       "startDate": "2020-01-02",
       "startPrice": 855923.8672,
-      "latestDate": "2026-11-27",
-      "latestPrice": 3099556.0,
+      "latestDate": "2026-12-01",
+      "latestPrice": 3270001.0,
       "initialShares": "각 종목 1주",
       "initialInvested": 855923.8672,
-      "currentValue": 3099556.0,
-      "profit": 2243632.1328,
-      "returnPct": 262.1299
+      "currentValue": 3270001.0,
+      "profit": 2414077.1328,
+      "returnPct": 282.0434
     },
     {
       "id": "SAMSUNG_ELEC",
@@ -155,13 +155,13 @@
       "market": "KRX",
       "startDate": "2020-01-02",
       "startPrice": 55200.0,
-      "latestDate": "2026-11-27",
-      "latestPrice": 179100.0,
+      "latestDate": "2026-12-01",
+      "latestPrice": 193600.0,
       "initialShares": 1,
       "initialInvested": 55200.0,
-      "currentValue": 179100.0,
-      "profit": 123900.0,
-      "returnPct": 224.4565
+      "currentValue": 193600.0,
+      "profit": 138400.0,
+      "returnPct": 250.7246
     },
     {
       "id": "SKHYNIX",
@@ -171,13 +171,13 @@
       "market": "KRX",
       "startDate": "2020-01-02",
       "startPrice": 94700.0,
-      "latestDate": "2026-11-27",
-      "latestPrice": 1110000.0,
+      "latestDate": "2026-12-01",
+      "latestPrice": 1284000.0,
       "initialShares": 1,
       "initialInvested": 94700.0,
-      "currentValue": 1110000.0,
-      "profit": 1015300.0,
-      "returnPct": 1072.1225
+      "currentValue": 1284000.0,
+      "profit": 1189300.0,
+      "returnPct": 1255.8606
     },
     {
       "id": "KIA",
@@ -187,13 +187,13 @@
       "market": "KRX",
       "startDate": "2020-01-02",
       "startPrice": 42500.0,
-      "latestDate": "2026-11-27",
-      "latestPrice": 94700.0,
+      "latestDate": "2026-12-01",
+      "latestPrice": 97800.0,
       "initialShares": 1,
       "initialInvested": 42500.0,
-      "currentValue": 94700.0,
-      "profit": 52200.0,
-      "returnPct": 122.8235
+      "currentValue": 97800.0,
+      "profit": 55300.0,
+      "returnPct": 130.1176
     },
     {
       "id": "SHINHAN",
@@ -203,13 +203,13 @@
       "market": "KRX",
       "startDate": "2020-01-02",
       "startPrice": 42600.0,
-      "latestDate": "2026-11-27",
-      "latestPrice": 83900.0,
+      "latestDate": "2026-12-01",
+      "latestPrice": 87300.0,
       "initialShares": 1,
       "initialInvested": 42600.0,
-      "currentValue": 83900.0,
-      "profit": 41300.0,
-      "returnPct": 96.9484
+      "currentValue": 87300.0,
+      "profit": 44700.0,
+      "returnPct": 104.9296
     },
     {
       "id": "AMOREPACIFIC",
@@ -219,13 +219,13 @@
       "market": "KRX",
       "startDate": "2020-01-02",
       "startPrice": 207500.0,
-      "latestDate": "2026-11-27",
-      "latestPrice": 142500.0,
+      "latestDate": "2026-12-01",
+      "latestPrice": 137800.0,
       "initialShares": 1,
       "initialInvested": 207500.0,
-      "currentValue": 142500.0,
-      "profit": -65000.0,
-      "returnPct": -31.3253
+      "currentValue": 137800.0,
+      "profit": -69700.0,
+      "returnPct": -33.5904
     },
     {
       "id": "SKYLIFE",
@@ -235,13 +235,13 @@
       "market": "KRX",
       "startDate": "2020-01-02",
       "startPrice": 8730.0,
-      "latestDate": "2026-11-27",
-      "latestPrice": 3850.0,
+      "latestDate": "2026-12-01",
+      "latestPrice": 3770.0,
       "initialShares": 1,
       "initialInvested": 8730.0,
-      "currentValue": 3850.0,
-      "profit": -4880.0,
-      "returnPct": -55.8992
+      "currentValue": 3770.0,
+      "profit": -4960.0,
+      "returnPct": -56.8156
     },
     {
       "id": "CJENM",
@@ -251,13 +251,13 @@
       "market": "KOSDAQ",
       "startDate": "2020-01-02",
       "startPrice": 155600.0,
-      "latestDate": "2026-11-27",
-      "latestPrice": 53600.0,
+      "latestDate": "2026-12-01",
+      "latestPrice": 50200.0,
       "initialShares": 1,
       "initialInvested": 155600.0,
-      "currentValue": 53600.0,
-      "profit": -102000.0,
-      "returnPct": -65.5527
+      "currentValue": 50200.0,
+      "profit": -105400.0,
+      "returnPct": -67.7378
     },
     {
       "id": "SHINWON",
@@ -267,13 +267,13 @@
       "market": "KRX",
       "startDate": "2020-01-02",
       "startPrice": 1840.0,
-      "latestDate": "2026-11-27",
-      "latestPrice": 966.0,
+      "latestDate": "2026-12-01",
+      "latestPrice": 1011.0,
       "initialShares": 1,
       "initialInvested": 1840.0,
-      "currentValue": 966.0,
-      "profit": -874.0,
-      "returnPct": -47.5
+      "currentValue": 1011.0,
+      "profit": -829.0,
+      "returnPct": -45.0543
     },
     {
       "id": "DONGYANG_EXP",
@@ -283,13 +283,13 @@
       "market": "KRX",
       "startDate": "2020-01-02",
       "startPrice": 27100.0,
-      "latestDate": "2026-11-27",
-      "latestPrice": 36550.0,
+      "latestDate": "2026-12-01",
+      "latestPrice": 36650.0,
       "initialShares": 1,
       "initialInvested": 27100.0,
-      "currentValue": 36550.0,
-      "profit": 9450.0,
-      "returnPct": 34.8708
+      "currentValue": 36650.0,
+      "profit": 9550.0,
+      "returnPct": 35.2399
     },
     {
       "id": "UNID",
@@ -299,13 +299,13 @@
       "market": "KRX",
       "startDate": "2020-01-02",
       "startPrice": 59213.8672,
-      "latestDate": "2026-11-27",
-      "latestPrice": 52400.0,
+      "latestDate": "2026-12-01",
+      "latestPrice": 52600.0,
       "initialShares": 1,
       "initialInvested": 59213.8672,
-      "currentValue": 52400.0,
-      "profit": -6813.8672,
-      "returnPct": -11.5072
+      "currentValue": 52600.0,
+      "profit": -6613.8672,
+      "returnPct": -11.1695
     },
     {
       "id": "HANSSEM",
@@ -315,13 +315,13 @@
       "market": "KRX",
       "startDate": "2020-01-02",
       "startPrice": 66700.0,
-      "latestDate": "2026-11-27",
-      "latestPrice": 30400.0,
+      "latestDate": "2026-12-01",
+      "latestPrice": 30500.0,
       "initialShares": 1,
       "initialInvested": 66700.0,
-      "currentValue": 30400.0,
-      "profit": -36300.0,
-      "returnPct": -54.4228
+      "currentValue": 30500.0,
+      "profit": -36200.0,
+      "returnPct": -54.2729
     },
     {
       "id": "SEOYONEHWA",
@@ -331,13 +331,13 @@
       "market": "KRX",
       "startDate": "2020-01-02",
       "startPrice": 5140.0,
-      "latestDate": "2026-11-27",
-      "latestPrice": 8590.0,
+      "latestDate": "2026-12-01",
+      "latestPrice": 8770.0,
       "initialShares": 1,
       "initialInvested": 5140.0,
-      "currentValue": 8590.0,
-      "profit": 3450.0,
-      "returnPct": 67.1206
+      "currentValue": 8770.0,
+      "profit": 3630.0,
+      "returnPct": 70.6226
     },
     {
       "id": "SAMYANGFOODS",
@@ -347,13 +347,13 @@
       "market": "KRX",
       "startDate": "2020-01-02",
       "startPrice": 89100.0,
-      "latestDate": "2026-11-27",
-      "latestPrice": 1303000.0,
+      "latestDate": "2026-12-01",
+      "latestPrice": 1286000.0,
       "initialShares": 1,
       "initialInvested": 89100.0,
-      "currentValue": 1303000.0,
-      "profit": 1213900.0,
-      "returnPct": 1362.4018
+      "currentValue": 1286000.0,
+      "profit": 1196900.0,
+      "returnPct": 1343.3221
     },
     {
       "id": "KOSPI",
@@ -363,13 +363,13 @@
       "market": "INDEX",
       "startDate": "2020-01-02",
       "startPrice": 2175.1699,
-      "latestDate": "2026-11-27",
-      "latestPrice": 4915.6802,
+      "latestDate": "2026-12-01",
+      "latestPrice": 5313.27,
       "initialShares": null,
       "initialInvested": 2175.1699,
-      "currentValue": 4915.6802,
-      "profit": 2740.5103,
-      "returnPct": 125.9906
+      "currentValue": 5313.27,
+      "profit": 3138.1001,
+      "returnPct": 144.2692
     },
     {
       "id": "SP500",
@@ -379,13 +379,13 @@
       "market": "INDEX",
       "startDate": "2020-01-02",
       "startPrice": 3257.8501,
-      "latestDate": "2026-11-27",
-      "latestPrice": 7297.4902,
+      "latestDate": "2026-11-30",
+      "latestPrice": 7344.73,
       "initialShares": null,
       "initialInvested": 3257.8501,
-      "currentValue": 7297.4902,
-      "profit": 4039.6401,
-      "returnPct": 123.9971
+      "currentValue": 7344.73,
+      "profit": 4086.8799,
+      "returnPct": 125.4471
     },
     {
       "id": "NASDAQ",
@@ -395,13 +395,13 @@
       "market": "INDEX",
       "startDate": "2020-01-02",
       "startPrice": 9092.1904,
-      "latestDate": "2026-11-27",
-      "latestPrice": 24129.5,
+      "latestDate": "2026-11-30",
+      "latestPrice": 24479.2109,
       "initialShares": null,
       "initialInvested": 9092.1904,
-      "currentValue": 24129.5,
-      "profit": 15037.3096,
-      "returnPct": 165.3871
+      "currentValue": 24479.2109,
+      "profit": 15387.0205,
+      "returnPct": 169.2334
     }
   ],
   "series": {
@@ -8865,6 +8865,16 @@
         "2026-11-27",
         324.4565,
         179100.0
+      ],
+      [
+        "2026-11-30",
+        347.2826,
+        191700.0
+      ],
+      [
+        "2026-12-01",
+        350.7246,
+        193600.0
       ]
     ],
     "SKHYNIX": [
@@ -17327,6 +17337,16 @@
         "2026-11-27",
         1172.1225,
         1110000.0
+      ],
+      [
+        "2026-11-30",
+        1306.2302,
+        1237000.0
+      ],
+      [
+        "2026-12-01",
+        1355.8606,
+        1284000.0
       ]
     ],
     "KIA": [
@@ -25789,6 +25809,16 @@
         "2026-11-27",
         222.8235,
         94700.0
+      ],
+      [
+        "2026-11-30",
+        232.9412,
+        99000.0
+      ],
+      [
+        "2026-12-01",
+        230.1176,
+        97800.0
       ]
     ],
     "SHINHAN": [
@@ -34251,6 +34281,16 @@
         "2026-11-27",
         196.9484,
         83900.0
+      ],
+      [
+        "2026-11-30",
+        200.4695,
+        85400.0
+      ],
+      [
+        "2026-12-01",
+        204.9296,
+        87300.0
       ]
     ],
     "AMOREPACIFIC": [
@@ -42713,6 +42753,16 @@
         "2026-11-27",
         68.6747,
         142500.0
+      ],
+      [
+        "2026-11-30",
+        66.3133,
+        137600.0
+      ],
+      [
+        "2026-12-01",
+        66.4096,
+        137800.0
       ]
     ],
     "SKYLIFE": [
@@ -51175,6 +51225,16 @@
         "2026-11-27",
         44.1008,
         3850.0
+      ],
+      [
+        "2026-11-30",
+        43.9863,
+        3840.0
+      ],
+      [
+        "2026-12-01",
+        43.1844,
+        3770.0
       ]
     ],
     "CJENM": [
@@ -59637,6 +59697,16 @@
         "2026-11-27",
         34.4473,
         53600.0
+      ],
+      [
+        "2026-11-30",
+        33.5476,
+        52200.0
+      ],
+      [
+        "2026-12-01",
+        32.2622,
+        50200.0
       ]
     ],
     "SHINWON": [
@@ -68099,6 +68169,16 @@
         "2026-11-27",
         52.5,
         966.0
+      ],
+      [
+        "2026-11-30",
+        54.7283,
+        1007.0
+      ],
+      [
+        "2026-12-01",
+        54.9457,
+        1011.0
       ]
     ],
     "DONGYANG_EXP": [
@@ -76561,6 +76641,16 @@
         "2026-11-27",
         134.8708,
         36550.0
+      ],
+      [
+        "2026-11-30",
+        133.5793,
+        36200.0
+      ],
+      [
+        "2026-12-01",
+        135.2399,
+        36650.0
       ]
     ],
     "UNID": [
@@ -85023,6 +85113,16 @@
         "2026-11-27",
         88.4928,
         52400.0
+      ],
+      [
+        "2026-11-30",
+        89.1683,
+        52800.0
+      ],
+      [
+        "2026-12-01",
+        88.8305,
+        52600.0
       ]
     ],
     "HANSSEM": [
@@ -93485,6 +93585,16 @@
         "2026-11-27",
         45.5772,
         30400.0
+      ],
+      [
+        "2026-11-30",
+        45.4273,
+        30300.0
+      ],
+      [
+        "2026-12-01",
+        45.7271,
+        30500.0
       ]
     ],
     "SEOYONEHWA": [
@@ -101947,6 +102057,16 @@
         "2026-11-27",
         167.1206,
         8590.0
+      ],
+      [
+        "2026-11-30",
+        170.0389,
+        8740.0
+      ],
+      [
+        "2026-12-01",
+        170.6226,
+        8770.0
       ]
     ],
     "SAMYANGFOODS": [
@@ -110409,6 +110529,16 @@
         "2026-11-27",
         1462.4018,
         1303000.0
+      ],
+      [
+        "2026-11-30",
+        1491.5825,
+        1329000.0
+      ],
+      [
+        "2026-12-01",
+        1443.3221,
+        1286000.0
       ]
     ],
     "KOSPI": [
@@ -118876,6 +119006,16 @@
         "2026-11-27",
         225.9906,
         4915.6802
+      ],
+      [
+        "2026-11-30",
+        240.035,
+        5221.1699
+      ],
+      [
+        "2026-12-01",
+        244.2692,
+        5313.27
       ]
     ],
     "SP500": [
@@ -127558,6 +127698,11 @@
         "2026-11-27",
         223.9971,
         7297.4902
+      ],
+      [
+        "2026-11-30",
+        225.4471,
+        7344.73
       ]
     ],
     "NASDAQ": [
@@ -136240,6 +136385,11 @@
         "2026-11-27",
         265.3871,
         24129.5
+      ],
+      [
+        "2026-11-30",
+        269.2334,
+        24479.2109
       ]
     ],
     "DGU_PORTFOLIO": [
@@ -144702,6 +144852,16 @@
         "2026-11-27",
         362.1299,
         3099556.0
+      ],
+      [
+        "2026-11-30",
+        381.4343,
+        3264787.0
+      ],
+      [
+        "2026-12-01",
+        382.0434,
+        3270001.0
       ]
     ]
   }
