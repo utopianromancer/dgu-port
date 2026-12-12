@@ -5,7 +5,7 @@
     "baseValue": 100,
     "priceField": "Close",
     "currencyNote": "국내 종목은 KRW, 미국 지수는 index level. 차트는 모두 시작점 100으로 정규화.",
-    "generatedAt": "2026-12-11T16:34:50+09:00",
+    "generatedAt": "2026-12-12T16:38:41+09:00",
     "timezone": "Asia/Seoul",
     "source": "Yahoo Finance via yfinance"
   },
@@ -379,13 +379,13 @@
       "market": "INDEX",
       "startDate": "2020-01-02",
       "startPrice": 3257.8501,
-      "latestDate": "2026-12-10",
-      "latestPrice": 7046.5698,
+      "latestDate": "2026-12-11",
+      "latestPrice": 7066.1699,
       "initialShares": null,
       "initialInvested": 3257.8501,
-      "currentValue": 7046.5698,
-      "profit": 3788.7197,
-      "returnPct": 116.2951
+      "currentValue": 7066.1699,
+      "profit": 3808.3198,
+      "returnPct": 116.8967
     },
     {
       "id": "NASDAQ",
@@ -395,13 +395,13 @@
       "market": "INDEX",
       "startDate": "2020-01-02",
       "startPrice": 9092.1904,
-      "latestDate": "2026-12-10",
-      "latestPrice": 23334.3398,
+      "latestDate": "2026-12-11",
+      "latestPrice": 23587.9609,
       "initialShares": null,
       "initialInvested": 9092.1904,
-      "currentValue": 23334.3398,
-      "profit": 14242.1494,
-      "returnPct": 156.6416
+      "currentValue": 23587.9609,
+      "profit": 14495.7705,
+      "returnPct": 159.431
     }
   ],
   "series": {
@@ -128303,6 +128303,11 @@
         "2026-12-10",
         216.2951,
         7046.5698
+      ],
+      [
+        "2026-12-11",
+        216.8967,
+        7066.1699
       ]
     ],
     "NASDAQ": [
@@ -137030,6 +137035,11 @@
         "2026-12-10",
         256.6416,
         23334.3398
+      ],
+      [
+        "2026-12-11",
+        259.431,
+        23587.9609
       ]
     ],
     "DGU_PORTFOLIO": [
