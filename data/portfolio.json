@@ -5,7 +5,7 @@
     "baseValue": 100,
     "priceField": "Close",
     "currencyNote": "국내 종목은 KRW, 미국 지수는 index level. 차트는 모두 시작점 100으로 정규화.",
-    "generatedAt": "2026-12-16T16:21:51+09:00",
+    "generatedAt": "2026-12-17T07:36:33+09:00",
     "timezone": "Asia/Seoul",
     "source": "Yahoo Finance via yfinance"
   },
@@ -363,13 +363,13 @@
       "market": "INDEX",
       "startDate": "2020-01-02",
       "startPrice": 2175.1699,
-      "latestDate": "2026-12-16",
-      "latestPrice": 5039.6899,
+      "latestDate": "2026-12-15",
+      "latestPrice": 5010.04,
       "initialShares": null,
       "initialInvested": 2175.1699,
-      "currentValue": 5039.6899,
-      "profit": 2864.52,
-      "returnPct": 131.6918
+      "currentValue": 5010.04,
+      "profit": 2834.8701,
+      "returnPct": 130.3287
     },
     {
       "id": "SP500",
@@ -379,13 +379,13 @@
       "market": "INDEX",
       "startDate": "2020-01-02",
       "startPrice": 3257.8501,
-      "latestDate": "2026-12-14",
-      "latestPrice": 6984.5801,
+      "latestDate": "2026-12-16",
+      "latestPrice": 6974.0801,
       "initialShares": null,
       "initialInvested": 3257.8501,
-      "currentValue": 6984.5801,
-      "profit": 3726.73,
-      "returnPct": 114.3923
+      "currentValue": 6974.0801,
+      "profit": 3716.23,
+      "returnPct": 114.07
     },
     {
       "id": "NASDAQ",
@@ -395,13 +395,13 @@
       "market": "INDEX",
       "startDate": "2020-01-02",
       "startPrice": 9092.1904,
-      "latestDate": "2026-12-14",
-      "latestPrice": 23308.75,
+      "latestDate": "2026-12-16",
+      "latestPrice": 23448.498,
       "initialShares": null,
       "initialInvested": 9092.1904,
-      "currentValue": 23308.75,
-      "profit": 14216.5596,
-      "returnPct": 156.3601
+      "currentValue": 23448.498,
+      "profit": 14356.3076,
+      "returnPct": 157.8971
     }
   ],
   "series": {
@@ -119778,9 +119778,9 @@
         5131.2402
       ],
       [
-        "2026-12-16",
-        231.6918,
-        5039.6899
+        "2026-12-15",
+        230.3287,
+        5010.04
       ]
     ],
     "SP500": [
@@ -128518,6 +128518,16 @@
         "2026-12-14",
         214.3923,
         6984.5801
+      ],
+      [
+        "2026-12-15",
+        211.5954,
+        6893.46
+      ],
+      [
+        "2026-12-16",
+        214.07,
+        6974.0801
       ]
     ],
     "NASDAQ": [
@@ -137255,6 +137265,16 @@
         "2026-12-14",
         256.3601,
         23308.75
+      ],
+      [
+        "2026-12-15",
+        254.1349,
+        23106.4297
+      ],
+      [
+        "2026-12-16",
+        257.8971,
+        23448.498
       ]
     ],
     "DGU_PORTFOLIO": [
